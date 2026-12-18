@@ -1,0 +1,16 @@
+[
+  {
+    "Delito": "Homicidio intencional",
+    "Categoria": "Delitos contra la vida y la integridad personal",
+    "etiqueta_origen": "HOMICIDIO INTENCIONAL",
+    "url": "https://www.mindefensa.gov.co/sites/web/content/published/api/v1.1/assets/CONT277702F4D1594584BC83F31A6060F235/native?download=true&siteId=Sitio-Web-Ministerio-Defensa",
+    "Sha":""
+  },
+  {
+    "Delito": "violencia intrafamiliar",
+    "Categoria": "Delitos contra la familia",
+    "etiqueta_origen": "VIOLENCIA INTRAFAMILIAR",
+    "url": "https://www.mindefensa.gov.co/sites/web/content/published/api/v1.1/assets/CONTE790B35DAF5C40B49C8B2B77AC7F0D08/native?download=true&siteId=Sitio-Web-Ministerio-Defensa",
+    "Sha":""
+  }
+]
